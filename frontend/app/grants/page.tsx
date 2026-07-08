@@ -22,7 +22,6 @@ export default function GrantsPage() {
           <div className="max-w-3xl mx-auto">
             <div className="mb-8">
               <div className="flex items-center gap-2 text-xs text-zinc-500 mb-3">
-                <span>📋</span>
                 <span>fhe-vesting · Factory on Sepolia</span>
               </div>
               <h1 className="text-2xl font-bold text-white mb-2">Grants</h1>

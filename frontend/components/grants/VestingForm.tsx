@@ -181,7 +181,6 @@ export function VestingForm({ managerAddress, onSuccess }: VestingFormProps) {
     return (
       <div className="card p-6 border-emerald-600/30 bg-emerald-950/10">
         <div className="flex items-center gap-3 mb-3">
-          <span className="text-3xl">✅</span>
           <div>
             <h3 className="section-title">Grants Created!</h3>
             <p className="section-subtitle">

@@ -9,30 +9,27 @@ const modes = [
     href: "/payroll",
     label: "Payroll",
     description: "Confidential bulk payouts",
-    icon: "💸",
     sdk: "fhe-disperse",
   },
   {
     href: "/airdrop",
     label: "Airdrop",
     description: "Community distributions",
-    icon: "🎯",
     sdk: "fhe-airdrop",
   },
   {
     href: "/grants",
     label: "Grants",
     description: "Team token vesting",
-    icon: "📋",
     sdk: "fhe-vesting",
   },
 ]
 
 const tools = [
-  { href: "/recipient", label: "My Allocations", icon: "🔐" },
-  { href: "/proof/generate", label: "Generate Proof", icon: "✅" },
-  { href: "/proof/verify", label: "Verify Proof", icon: "🔍" },
-  { href: "/faucet", label: "Testnet Faucet", icon: "🚰" },
+  { href: "/recipient", label: "My Allocations" },
+  { href: "/proof/generate", label: "Generate Proof" },
+  { href: "/proof/verify", label: "Verify Proof" },
+  { href: "/faucet", label: "Testnet Faucet" },
 ]
 
 export function Sidebar() {
@@ -58,7 +55,6 @@ export function Sidebar() {
                     : "text-zinc-400 hover:text-white hover:bg-zinc-800/60"
                 )}
               >
-                <span className="text-base">{mode.icon}</span>
                 <div className="min-w-0">
                   <div className="font-medium leading-none mb-0.5">{mode.label}</div>
                   <div className="text-xs text-zinc-500 group-hover:text-zinc-400 truncate">
@@ -87,7 +83,6 @@ export function Sidebar() {
                     : "text-zinc-400 hover:text-white hover:bg-zinc-800/60"
                 )}
               >
-                <span className="text-base">{tool.icon}</span>
                 <span className="font-medium">{tool.label}</span>
               </Link>
             ))}

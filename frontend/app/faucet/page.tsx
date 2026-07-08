@@ -55,7 +55,6 @@ export default function FaucetPage() {
           <div className="max-w-2xl mx-auto">
             <div className="mb-8">
               <div className="flex items-center gap-2 text-xs text-zinc-500 mb-3">
-                <span>🚰</span>
                 <span>Sepolia only — throws on mainnet</span>
               </div>
               <h1 className="text-2xl font-bold text-white mb-2">Testnet Faucet</h1>
@@ -101,7 +100,7 @@ export default function FaucetPage() {
                   )}
                   {mintTTT.isSuccess && (
                     <p className="text-emerald-400 text-xs mb-3">
-                      ✅ 10,000 TTT minted!
+                      10,000 TTT minted
                     </p>
                   )}
 
@@ -148,7 +147,7 @@ export default function FaucetPage() {
                   )}
                   {mintCTTT.isSuccess && (
                     <p className="text-emerald-400 text-xs mb-3">
-                      ✅ 10,000 CTTT minted!
+                      10,000 CTTT minted
                     </p>
                   )}
 

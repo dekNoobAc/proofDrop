@@ -33,7 +33,6 @@ export default function RecipientPage() {
           <Sidebar />
           <main className="flex-1 flex items-center justify-center p-8">
             <div className="card p-10 text-center max-w-md">
-              <div className="text-5xl mb-4">🔐</div>
               <h2 className="text-xl font-bold text-white mb-2">
                 Connect Your Wallet
               </h2>

@@ -23,7 +23,6 @@ export default function DashboardPage() {
               {[
                 {
                   href: "/payroll",
-                  icon: "💸",
                   title: "Payroll",
                   description: "Bulk confidential payouts via fhe-disperse",
                   cta: "New Payroll Run",
@@ -31,7 +30,6 @@ export default function DashboardPage() {
                 },
                 {
                   href: "/airdrop",
-                  icon: "🎯",
                   title: "Airdrop",
                   description: "EIP-712 signed claim campaigns via fhe-airdrop",
                   cta: "New Campaign",
@@ -39,7 +37,6 @@ export default function DashboardPage() {
                 },
                 {
                   href: "/grants",
-                  icon: "📋",
                   title: "Grants",
                   description: "Confidential vesting schedules via fhe-vesting",
                   cta: "Create Grants",
@@ -48,7 +45,6 @@ export default function DashboardPage() {
               ].map((mode) => (
                 <div key={mode.href} className="card p-5">
                   <div className="flex items-center gap-3 mb-3">
-                    <span className="text-2xl">{mode.icon}</span>
                     <div>
                       <h3 className="font-semibold text-white">{mode.title}</h3>
                       <p className="text-xs text-zinc-500 font-mono">{mode.sdk}</p>
@@ -79,7 +75,6 @@ export default function DashboardPage() {
                   href="/proof/generate"
                   className="flex items-center gap-3 p-4 rounded-xl border border-zinc-700 hover:border-violet-500/50 bg-zinc-900/60 hover:bg-zinc-800/60 transition-all group"
                 >
-                  <span className="text-2xl">✅</span>
                   <div>
                     <p className="font-medium text-white text-sm group-hover:text-violet-300 transition-colors">
                       Generate Proof
@@ -93,7 +88,6 @@ export default function DashboardPage() {
                   href="/proof/verify"
                   className="flex items-center gap-3 p-4 rounded-xl border border-zinc-700 hover:border-zinc-500 bg-zinc-900/60 hover:bg-zinc-800/60 transition-all group"
                 >
-                  <span className="text-2xl">🔍</span>
                   <div>
                     <p className="font-medium text-white text-sm">
                       Verify a Proof
@@ -105,7 +99,6 @@ export default function DashboardPage() {
                   href="/recipient"
                   className="flex items-center gap-3 p-4 rounded-xl border border-zinc-700 hover:border-zinc-500 bg-zinc-900/60 hover:bg-zinc-800/60 transition-all group"
                 >
-                  <span className="text-2xl">🔐</span>
                   <div>
                     <p className="font-medium text-white text-sm">
                       My Allocations
@@ -117,7 +110,6 @@ export default function DashboardPage() {
                   href="/faucet"
                   className="flex items-center gap-3 p-4 rounded-xl border border-zinc-700 hover:border-zinc-500 bg-zinc-900/60 hover:bg-zinc-800/60 transition-all group"
                 >
-                  <span className="text-2xl">🚰</span>
                   <div>
                     <p className="font-medium text-white text-sm">
                       Testnet Faucet

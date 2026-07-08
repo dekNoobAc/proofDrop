@@ -53,7 +53,6 @@ export function ManagerSetup({ token, onCreated }: ManagerSetupProps) {
     return (
       <div className="card p-6 border-emerald-600/30 bg-emerald-950/10">
         <div className="flex items-center gap-3 mb-3">
-          <span className="text-3xl">✅</span>
           <div>
             <h3 className="section-title">Grants Manager Deployed!</h3>
             <p className="section-subtitle">Your vesting manager clone is live on Sepolia</p>

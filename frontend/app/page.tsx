@@ -58,7 +58,6 @@ export default function LandingPage() {
           {[
             {
               href: "/payroll",
-              icon: "💸",
               title: "Payroll",
               subtitle: "fhe-disperse",
               description:
@@ -68,7 +67,6 @@ export default function LandingPage() {
             },
             {
               href: "/airdrop",
-              icon: "🎯",
               title: "Airdrop",
               subtitle: "fhe-airdrop",
               description:
@@ -78,7 +76,6 @@ export default function LandingPage() {
             },
             {
               href: "/grants",
-              icon: "📋",
               title: "Grants",
               subtitle: "fhe-vesting",
               description:
@@ -89,7 +86,6 @@ export default function LandingPage() {
           ].map((mode) => (
             <Link key={mode.href} href={mode.href} className="card-hover p-6 group">
               <div className="flex items-center gap-3 mb-4">
-                <span className="text-3xl">{mode.icon}</span>
                 <div>
                   <h3 className="font-bold text-white">{mode.title}</h3>
                   <p className="text-xs text-zinc-500 font-mono">{mode.subtitle}</p>
@@ -124,32 +120,27 @@ export default function LandingPage() {
             {[
               {
                 type: "Minimum",
-                icon: "📊",
                 example: "I received ≥ $5,000",
                 use: "Loan applications, income verification",
               },
               {
                 type: "Range",
-                icon: "📈",
                 example: "I received $10k–$50k",
                 use: "Investor disclosure, compliance",
               },
               {
                 type: "Source",
-                icon: "🏷️",
                 example: "I received from CompanyX DAO",
                 use: "Employment verification",
               },
               {
                 type: "Exact",
-                icon: "🔐",
                 example: "Exact amount for one verifier",
                 use: "Tax authority, auditor",
               },
             ].map((p) => (
               <div key={p.type} className="card p-4">
                 <div className="flex items-center gap-2 mb-2">
-                  <span>{p.icon}</span>
                   <span className="font-semibold text-white text-sm">{p.type} Proof</span>
                 </div>
                 <p className="text-violet-400 text-sm font-medium mb-1">
