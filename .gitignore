@@ -1,3 +1,28 @@
+# dependencies
+node_modules
+**/node_modules
+
+# environment
 .env
-*.md
-!README.md
+.env.local
+.env*.local
+**/.env
+**/.env.local
+**/.env*.local
+
+# build outputs
+contracts/artifacts
+contracts/cache
+contracts/typechain-types
+frontend/.next
+frontend/out
+
+# pnpm / npm
+pnpm-lock.yaml
+package-lock.json
+
+# misc
+.DS_Store
+*.log
+
+template
