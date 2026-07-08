@@ -6,7 +6,7 @@ A fully on-chain confidential token distribution protocol where every payout amo
 
 ## Demo Video
 
-> *Demo video coming soon*
+[![VulnVault Demo](./screen.png)](https://youtu.be/1VkeAL_cIXw?si=qo17Gb8OYxdCc8bu)
 
 ---
 
@@ -114,38 +114,38 @@ All distributions are denominated in **CTTT**, an [ERC-7984](https://eips.ethere
 ```
 ┌──────────────────────────────────────────────────────────────────────┐
 │                      Frontend (Next.js 15)                           │
-│     TokenOps SDK — wagmi v2 — viem — @zama-fhe/react-sdk            │
+│     TokenOps SDK — wagmi v2 — viem — @zama-fhe/react-sdk             │
 └────────────────────────────┬─────────────────────────────────────────┘
                              │ euint64 handles + inputProofs
                              ▼
 ┌──────────────────────────────────────────────────────────────────────┐
 │                       Sepolia Testnet (fhEVM)                        │
 │                                                                      │
-│  ┌─────────────────┐    ┌──────────────────┐    ┌────────────────┐  │
-│  │  FheDisperseV1  │    │ FheAirdropFactory│    │FheVestingFctry │  │
-│  │  (push payroll) │    │ (pull airdrop)   │    │(pull vesting)  │  │
-│  └────────┬────────┘    └────────┬─────────┘    └───────┬────────┘  │
-│           │                     │                       │           │
-│           └─────────────────────┴───────────────────────┘           │
-│                                 │ euint64 handles                   │
-│                    ┌────────────▼────────────┐                      │
+│  ┌─────────────────┐    ┌──────────────────┐    ┌────────────────┐   │
+│  │  FheDisperseV1  │    │ FheAirdropFactory│    │FheVestingFctry │   │
+│  │  (push payroll) │    │ (pull airdrop)   │    │(pull vesting)  │   │
+│  └────────┬────────┘    └────────┬─────────┘    └───────┬────────┘   │
+│           │                     │                       │            │
+│           └─────────────────────┴───────────────────────┘            │
+│                                 │ euint64 handles                    │
+│                    ┌────────────▼────────────┐                       │
 │                    │   CTTT (ERC-7984)        │                      │
 │                    │  euint64 balances        │                      │
-│                    └────────────┬────────────┘                      │
+│                    └────────────┬────────────┘                       │
 │                                 │ disclose handle to verifier        │
-│                    ┌────────────▼────────────┐                      │
+│                    ┌────────────▼────────────┐                       │
 │                    │       ProofGate          │                      │
 │                    │  FHE.gte(handle, min)    │                      │
 │                    │  → ebool oracle result   │                      │
-│                    └─────────────────────────┘                      │
-│                    ┌─────────────────────────┐                      │
+│                    └─────────────────────────┘                       │
+│                    ┌─────────────────────────┐                       │
 │                    │  ProofDropRegistry       │                      │
 │                    │  (on-chain proof index)  │                      │
-│                    └─────────────────────────┘                      │
-│                    ┌─────────────────────────┐                      │
+│                    └─────────────────────────┘                       │
+│                    ┌─────────────────────────┐                       │ 
 │                    │     Zama KMS / Relayer   │                      │
-│                    │     (off-chain FHE)      │                      │
-│                    └─────────────────────────┘                      │
+│                    │     (off-chain FHE)      │                      │ 
+│                    └─────────────────────────┘                       │
 └──────────────────────────────────────────────────────────────────────┘
 ```
 
